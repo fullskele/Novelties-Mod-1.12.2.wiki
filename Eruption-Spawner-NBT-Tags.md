@@ -1,5 +1,3 @@
-
-
 |Tag|What does it change?|Default Value|Notes|
 |---|---|---|---|
 |spawnrateMin|The minimum number of ticks between spawns.|20||
@@ -12,3 +10,8 @@
 |blockId|The block type that can be spawned.||Must be a valid block id|
 |meta|Block metadata (damage value / variant).|||
 |weight|Chance weight for spawning this block relative to others.||Higher weight = higher chance|
+
+---
+Example command for a custom Eruption Spawner:
+
+```/setblock ~ ~ ~ eruptionspawner:eruptor_block 0 replace {spawnrateMin:30, spawnrateMax:80, blocksSpawned:20, velocity:1.0f, yOffset:1.0f, angle:45.0f, weightedListBlocks:[{blockId:"minecraft:stone",weight:3},{blockId:"minecraft:cobblestone",meta:0,weight:1},{blockId:"minecraft:sand",meta:0,weight:2}]}```
