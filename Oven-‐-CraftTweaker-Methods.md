@@ -1,4 +1,4 @@
-## Importing
+## Import
 
 Make sure you import the class in your script:
 
@@ -6,6 +6,9 @@ Make sure you import the class in your script:
 import mods.novelties.Oven;
 ```
 
-## Methods
--TODO list hyperlinks here
+## addShaped
 
+
+## addShapeless
+
+## addShapedMirrored
