@@ -24,4 +24,4 @@ Oven.clear() //clears all registered Oven recipes
 ```
 # Notes
 * Arrays (inputs, replacements) must contain 9 items. This doesn't affect crafting for recipes of smaller size (2x2, 1x3 etc).
-* Outputs and replacements must be specific items and do not accept oredictionary.
+* output and replacements must be specific items and do not accept oredictionary.
