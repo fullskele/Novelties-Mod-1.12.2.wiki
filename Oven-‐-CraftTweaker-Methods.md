@@ -5,7 +5,7 @@ Make sure you import the class in your script:
 ```zenscript
 import mods.novelties.Oven;
 ```
-# Methods:
+# Methods
 ## addShaped
 ```zenscript
 Oven.addShaped(IItemStack output, IIngredient[] inputs, int cookTime, @Optional float xp, @Optional IItemStack[] replacements)
