@@ -1,3 +1,6 @@
+Example
+-
+
 |Tag|What does it change?|Default Value|Notes|
 |---|---|---|---|
 |spawnrateMin|The minimum number of ticks between spawns.|20||
